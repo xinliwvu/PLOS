@@ -1,1 +1,2 @@
-This notebook implements the experiment contained in "The Autonomic Urysohn Collapse: A Thermodynamic and Topological Framework for Dynamic Learned Index Structures" (VLDB 2027 Vision Paper)
+This repository contains all experiments required to reproduce the results reported in the PLOS paper titled "What should we forget?
+A scaffold-flow model of selectively revisable consolidation"
